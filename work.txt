@@ -1,0 +1,10 @@
+hey what u have to do is or require for this
+
+rust
+gcc compiler 
+
+cargo build 
+cargo run 
+
+
+sleect the provider and choose rhe model with context kenght 8000 just it willrun

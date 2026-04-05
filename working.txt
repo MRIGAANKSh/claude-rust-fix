@@ -1,0 +1,8 @@
+cerebras_aopi-csk-89wcerr54wmyxd2v5j59medy2yj6845dfn5xetj4vhyr3e6r
+
+
+provider-cerebras
+
+
+model-qwen
+
