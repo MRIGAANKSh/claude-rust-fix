@@ -1,0 +1,16 @@
+# Rust
+target/
+**/target/
+
+# binaries
+*.exe
+*.rlib
+*.dll
+
+# logs
+*.log
+
+# IDE
+.idea/
+config.bat
+node_modules
